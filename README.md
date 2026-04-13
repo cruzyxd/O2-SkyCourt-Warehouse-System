@@ -1,4 +1,4 @@
-# SkyCourt Warehouse System
+# O2mation SkyCourt Warehouse System
 
 A modern, efficient warehouse management system built with a React frontend and a Python (Flask) backend. Designed for seamless inventory tracking, barcode generation, and movement logging.
 
